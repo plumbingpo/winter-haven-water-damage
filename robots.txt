@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationwinterhaven.com/sitemap.xml
